@@ -1,22 +1,26 @@
-import { IonContent, IonHeader, IonPage, IonTitle, IonToolbar } from '@ionic/react';
-import ExploreContainer from '../components/ExploreContainer';
+import { IonContent, IonPage } from '@ionic/react';
 import './Tab1.css';
+import { useProfile } from '../hooks/useProfile';
+import ProfileHeader from '../components/profile/ProfileHeader';
+import ProfileStats from '../components/profile/ProfileStats';
+import ProfileSkills from '../components/profile/ProfileSkills';
+import ProfileAchievements from '../components/profile/ProfileAchievements';
 
 const Tab1: React.FC = () => {
+  const profile = useProfile();
   return (
     <IonPage>
-      <IonHeader>
-        <IonToolbar>
-          <IonTitle>Tab 1</IonTitle>
-        </IonToolbar>
-      </IonHeader>
       <IonContent fullscreen>
-        <IonHeader collapse="condense">
-          <IonToolbar>
-            <IonTitle size="large">Tab 1</IonTitle>
-          </IonToolbar>
-        </IonHeader>
-        <ExploreContainer name="Tab 1 page" />
+        <div className="relative flex min-h-screen w-full flex-col justify-between bg-[#111618] overflow-x-hidden" style={{ fontFamily: 'ui-sans-serif, system-ui, sans-serif' }}>
+          <div>
+            <ProfileHeader title="Perfil" initials={profile.initials} fullName={profile.fullName} level={profile.level} role={profile.role} />
+            <ProfileStats stats={profile.stats} />
+            <ProfileSkills skills={profile.skills} />
+            <ProfileAchievements achievements={profile.achievements} />
+          </div>
+
+          {/* Tabs removidas: usamos IonTabBar de App.tsx */}
+        </div>
       </IonContent>
     </IonPage>
   );

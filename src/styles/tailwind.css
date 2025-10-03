@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+/* Preferencia de tema oscuro acorde al diseño */
+:root {
+  color-scheme: dark;
+}
+
+

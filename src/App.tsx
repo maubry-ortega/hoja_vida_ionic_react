@@ -10,7 +10,7 @@ import {
   setupIonicReact
 } from '@ionic/react';
 import { IonReactRouter } from '@ionic/react-router';
-import { ellipse, square, triangle } from 'ionicons/icons';
+import { personCircle, codeSlash, folderOpen } from 'ionicons/icons';
 import Tab1 from './pages/Tab1';
 import Tab2 from './pages/Tab2';
 import Tab3 from './pages/Tab3';
@@ -52,31 +52,31 @@ const App: React.FC = () => (
     <IonReactRouter>
       <IonTabs>
         <IonRouterOutlet>
-          <Route exact path="/tab1">
+          <Route exact path="/perfil">
             <Tab1 />
           </Route>
-          <Route exact path="/tab2">
+          <Route exact path="/habilidades">
             <Tab2 />
           </Route>
-          <Route path="/tab3">
+          <Route path="/proyectos">
             <Tab3 />
           </Route>
           <Route exact path="/">
-            <Redirect to="/tab1" />
+            <Redirect to="/perfil" />
           </Route>
         </IonRouterOutlet>
         <IonTabBar slot="bottom">
-          <IonTabButton tab="tab1" href="/tab1">
-            <IonIcon aria-hidden="true" icon={triangle} />
-            <IonLabel>Tab 1</IonLabel>
+          <IonTabButton tab="perfil" href="/perfil">
+            <IonIcon aria-hidden="true" icon={personCircle} />
+            <IonLabel>Perfil</IonLabel>
           </IonTabButton>
-          <IonTabButton tab="tab2" href="/tab2">
-            <IonIcon aria-hidden="true" icon={ellipse} />
-            <IonLabel>Tab 2</IonLabel>
+          <IonTabButton tab="habilidades" href="/habilidades">
+            <IonIcon aria-hidden="true" icon={codeSlash} />
+            <IonLabel>Habilidades</IonLabel>
           </IonTabButton>
-          <IonTabButton tab="tab3" href="/tab3">
-            <IonIcon aria-hidden="true" icon={square} />
-            <IonLabel>Tab 3</IonLabel>
+          <IonTabButton tab="proyectos" href="/proyectos">
+            <IonIcon aria-hidden="true" icon={folderOpen} />
+            <IonLabel>Proyectos</IonLabel>
           </IonTabButton>
         </IonTabBar>
       </IonTabs>
