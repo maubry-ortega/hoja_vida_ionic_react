@@ -1,0 +1,7 @@
+{
+  "name": "hoja_vida_ionic_react",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}
