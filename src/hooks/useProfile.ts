@@ -3,10 +3,10 @@ import type { ProfileData } from '../types/profile';
 
 export function useProfile(): ProfileData {
   return useMemo<ProfileData>(() => ({
-    fullName: 'Alex Ramirez',
+    fullName: 'Maubry Ortega',
     level: 'Nivel 12',
     role: 'Desarrollador Full Stack',
-    initials: 'AR',
+    initials: 'MO',
     stats: [
       { label: 'Puntos de Habilidad', value: 250 },
       { label: 'Logros', value: 15 },
