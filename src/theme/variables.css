@@ -1,2 +1,23 @@
 /* For information on how to create your own theme, please see:
 http://ionicframework.com/docs/theming/ */
+
+/* Custom Select for Filters */
+.custom-select::part(container) {
+  border-radius: 8px;
+  border: 1px solid rgb(86, 86, 86);
+  background-color: #1e293b;
+}
+
+.custom-select::part(text) {
+  font-size: 0.875rem; /* 14px */
+  color: #cbd5e1;
+}
+
+.custom-select::part(icon) {
+  font-size: 1.2rem;
+  color: #94a3b8;
+}
+
+.custom-select.select-expanded::part(icon) {
+  color: var(--ion-color-primary);
+}

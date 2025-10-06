@@ -1,8 +1,41 @@
 @import "tailwindcss";
+@import "./animations.css";
 
-/* Preferencia de tema oscuro acorde al diseño */
+/* Tema oscuro global */
 :root {
   color-scheme: dark;
+  --ion-color-primary: #3b82f6;
+  --ion-color-primary-rgb: 59, 130, 246;
+  --ion-color-primary-contrast: #ffffff;
+  --ion-color-primary-contrast-rgb: 255, 255, 255;
+  --ion-color-primary-shade: #3472d8;
+  --ion-color-primary-tint: #4d8ff7;
+  
+  --ion-background-color: #0f172a;
+  --ion-background-color-rgb: 15, 23, 42;
+  --ion-text-color: #f1f5f9;
+  --ion-text-color-rgb: 241, 245, 249;
+  
+  --ion-color-step-50: #1e293b;
+  --ion-color-step-100: #334155;
+  --ion-color-step-150: #475569;
+  --ion-color-step-200: #64748b;
+  --ion-color-step-250: #94a3b8;
+  --ion-color-step-300: #cbd5e1;
+  --ion-color-step-350: #e2e8f0;
+  --ion-color-step-400: #f1f5f9;
+  --ion-color-step-450: #f8fafc;
+  --ion-color-step-500: #ffffff;
+}
+
+/* Aplicar tema oscuro a todos los elementos */
+* {
+  color-scheme: dark;
+}
+
+body {
+  background-color: #0f172a;
+  color: #f1f5f9;
 }
 
 

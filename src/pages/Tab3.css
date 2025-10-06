@@ -1,0 +1,8 @@
+ion-toolbar {
+  --background: transparent;
+  --border-width: 0;
+}
+
+.page-background {
+  --background: linear-gradient(180deg, #1e293b, #0f172a 300px);
+}

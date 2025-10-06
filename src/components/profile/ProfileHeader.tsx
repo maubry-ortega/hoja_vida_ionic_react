@@ -26,9 +26,12 @@ const ProfileHeader: React.FC<Props> = ({ title, initials, fullName, level, role
       <div className="flex p-4">
         <div className="flex w-full flex-col gap-4 items-center">
           <div className="flex gap-4 flex-col items-center">
-            <div className="bg-[#1c2327] rounded-full w-32 h-32 flex items-center justify-center text-white text-3xl font-bold">
-              {initials}
-            </div>
+            <div
+              className="bg-center bg-no-repeat aspect-square bg-cover rounded-full min-h-32 w-32"
+              style={{
+                backgroundImage: 'url("/img/perfil.jpeg")',
+              }}
+            />
             <div className="flex flex-col items-center justify-center">
               <p className="text-white text-[22px] font-bold leading-tight tracking-[-0.015em] text-center">{fullName}</p>
               <p className="text-[#9db0b9] text-base leading-normal text-center">{level}</p>

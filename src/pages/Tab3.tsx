@@ -1,22 +1,14 @@
-import { IonContent, IonHeader, IonPage, IonTitle, IonToolbar } from '@ionic/react';
-import ExploreContainer from '../components/ExploreContainer';
+import { IonContent, IonPage } from '@ionic/react';
+import GitHubProjectsList from '../components/projects/GitHubProjectsList';
 import './Tab3.css';
 
 const Tab3: React.FC = () => {
+  const githubUsername = 'maubry-ortega';
+
   return (
     <IonPage>
-      <IonHeader>
-        <IonToolbar>
-          <IonTitle>Proyectos</IonTitle>
-        </IonToolbar>
-      </IonHeader>
-      <IonContent fullscreen>
-        <IonHeader collapse="condense">
-          <IonToolbar>
-            <IonTitle size="large">Proyectos</IonTitle>
-          </IonToolbar>
-        </IonHeader>
-        <ExploreContainer name="Proyectos" />
+      <IonContent fullscreen className="page-background">
+        <GitHubProjectsList username={githubUsername} />
       </IonContent>
     </IonPage>
   );
