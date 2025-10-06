@@ -1,4 +1,5 @@
 import React from 'react';
+import { IonCard, IonCardContent, IonGrid, IonRow, IonCol, IonText } from '@ionic/react';
 import type { ProfileStat } from '../../types/profile';
 
 type Props = {
@@ -7,16 +8,24 @@ type Props = {
 
 const ProfileStats: React.FC<Props> = ({ stats }) => {
   return (
-    <div className="flex flex-wrap gap-3 px-4 py-3">
-      {stats.map((s) => (
-        <div key={s.label} className="flex min-w-[111px] flex-1 basis-[fit-content] flex-col gap-2 rounded-lg border border-[#3b4b54] p-3 items-center text-center">
-          <p className="text-white text-2xl font-bold leading-tight">{s.value}</p>
-          <div className="flex items-center gap-2">
-            <p className="text-[#9db0b9] text-sm leading-normal">{s.label}</p>
-          </div>
-        </div>
-      ))}
-    </div>
+    <IonCard className="bg-slate-800/50 border border-slate-700 rounded-2xl shadow-xl">
+      <IonCardContent>
+        <IonGrid>
+          <IonRow className="ion-justify-content-center ion-align-items-center text-center">
+            {stats.map((s) => (
+              <IonCol size="4" key={s.label}>
+                <IonText color="light">
+                  <p className="text-2xl font-bold">{s.value}</p>
+                </IonText>
+                <IonText color="medium">
+                  <p className="text-xs uppercase tracking-wider">{s.label}</p>
+                </IonText>
+              </IonCol>
+            ))}
+          </IonRow>
+        </IonGrid>
+      </IonCardContent>
+    </IonCard>
   );
 };
 

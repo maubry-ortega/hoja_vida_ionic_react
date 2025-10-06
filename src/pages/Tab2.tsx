@@ -1,22 +1,22 @@
 import { IonContent, IonHeader, IonPage, IonTitle, IonToolbar } from '@ionic/react';
-import ExploreContainer from '../components/ExploreContainer';
 import './Tab2.css';
+import { useProfile } from '../hooks/useProfile';
+import Timeline from '../components/timeline/Timeline';
 
 const Tab2: React.FC = () => {
+  const { timeline } = useProfile();
+
   return (
     <IonPage>
-      <IonHeader>
+      <IonHeader translucent={true} className="ion-no-border">
         <IonToolbar>
-          <IonTitle>Habilidades</IonTitle>
+          <IonTitle className="text-white font-bold">Experiencia</IonTitle>
         </IonToolbar>
       </IonHeader>
-      <IonContent fullscreen>
-        <IonHeader collapse="condense">
-          <IonToolbar>
-            <IonTitle size="large">Habilidades</IonTitle>
-          </IonToolbar>
-        </IonHeader>
-        <ExploreContainer name="Habilidades" />
+      <IonContent fullscreen className="page-background">
+        <div className="ion-padding">
+          <Timeline events={timeline} />
+        </div>
       </IonContent>
     </IonPage>
   );

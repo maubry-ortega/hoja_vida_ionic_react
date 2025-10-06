@@ -21,6 +21,7 @@ export interface GitHubRepository {
 }
 
 export interface GitHubUser {
+  created_at: string | number | Date;
   login: string;
   id: number;
   avatar_url: string;

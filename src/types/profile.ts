@@ -13,6 +13,26 @@ export type ProfileAchievement = {
   description: string;
   color: string; // background color placeholder
   emoji: string; // local emoji as visual instead of remote image
+  unlocked: boolean;
+  unlockCondition?: string;
+  imageKeyword: string;
+  data?: Record<string, any>;
+};
+
+export type TimelineEvent = {
+  type: 'work' | 'education';
+  title: string;
+  subtitle: string;
+  date: string;
+  description: string;
+};
+
+export type ContactInfo = {
+  email: string;
+  phone: string;
+  linkedin: string;
+  github: string;
+  location: string;
 };
 
 export type ProfileData = {
@@ -20,9 +40,10 @@ export type ProfileData = {
   level: string;
   role: string;
   initials: string;
+  bio: string;
+  contact: ContactInfo;
   stats: ProfileStat[];
   skills: ProfileSkill[];
   achievements: ProfileAchievement[];
+  timeline: TimelineEvent[];
 };
-
-
