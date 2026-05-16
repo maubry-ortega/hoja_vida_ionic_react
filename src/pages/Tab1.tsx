@@ -13,7 +13,14 @@ const Tab1: React.FC = () => {
       <IonContent fullscreen>
         <div className="relative flex min-h-screen w-full flex-col justify-between bg-[#111618] overflow-x-hidden" style={{ fontFamily: 'ui-sans-serif, system-ui, sans-serif' }}>
           <div>
-            <ProfileHeader title="Perfil" initials={profile.initials} fullName={profile.fullName} level={profile.level} role={profile.role} />
+            <ProfileHeader
+              title="Perfil Profesional"
+              initials={profile.initials}
+              fullName={profile.fullName}
+              level={profile.level}
+              role={profile.role}
+              summary={profile.summary}
+            />
             <ProfileStats stats={profile.stats} />
             <ProfileSkills skills={profile.skills} />
             <ProfileAchievements achievements={profile.achievements} />

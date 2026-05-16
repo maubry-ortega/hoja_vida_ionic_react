@@ -6,9 +6,10 @@ type Props = {
   fullName: string;
   level: string;
   role: string;
+  summary?: string;
 };
 
-const ProfileHeader: React.FC<Props> = ({ title, initials, fullName, level, role }) => {
+const ProfileHeader: React.FC<Props> = ({ title, initials, fullName, level, role, summary }) => {
   return (
     <div>
       <div className="flex items-center bg-[#111618] p-4 pb-2 justify-between">
@@ -35,6 +36,11 @@ const ProfileHeader: React.FC<Props> = ({ title, initials, fullName, level, role
               <p className="text-[#9db0b9] text-base leading-normal text-center">{role}</p>
             </div>
           </div>
+          {summary && (
+            <div className="text-[#9db0b9] text-sm text-center px-2 pt-2">
+              {summary}
+            </div>
+          )}
         </div>
       </div>
     </div>

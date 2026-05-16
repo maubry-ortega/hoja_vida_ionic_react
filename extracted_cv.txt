@@ -1,0 +1,506 @@
+HOJA DE VIDA
+
+DATOS PERSONALES
+
+NOMBRE:
+
+MAUBRY YADID
+
+APELLIDOS:
+
+ORTEGA SÁNCHEZ
+
+LUGAR DE NACIMIENTO:
+
+CANDELARIA, VALLE DEL CAUCA
+
+FECHA DE NACIMIENTO:
+
+03/09/2006
+
+IDENTIFICACIÓN:
+
+C.C. N° 1.115.548.450
+
+DIRECCIÓN ACTUAL:
+
+VEREDA EL YARUMO
+
+PROFESIÓN:
+
+DESARROLLADOR DE SOFTWARE
+
+MUNICIPIO:
+
+ORITO PUTUMAYO
+
+CORREO:
+
+ortegamaubry@gmail.com
+
+TELÉFONO:
+
+3125343180
+
+PERFIL PROFESIONAL
+Desarrollador FullStack con experiencia en el diseño y desarrollo de
+soluciones web y móviles integrales. Enfocado en la resolución de
+problemas mediante software, con una alta capacidad de
+aprendizaje autodidacta y gran interés por todo el ciclo de vida del
+desarrollo.
+Tengo facilidad para estructurar proyectos, documentar
+procesos y aplicar buenas prácticas de desarrollo, priorizando
+siempre la calidad del código, la mantenibilidad y la escalabilidad
+de las soluciones.
+Destaco por mi compromiso, responsabilidad y sólida capacidad
+para el trabajo en equipo, junto con una actitud proactiva frente a
+desafíos tecnológicos y entornos de aprendizaje continuo.
+HABILIDADES TECNICAS
+Lenguajes de Programación:
+• Java
+•
+
+JavaScript
+
+•
+
+TypeScript
+
+•
+
+Python
+
+•
+
+Dart
+
+Frameworks y Tecnologías:
+• React
+•
+
+Node.js (Express)
+
+•
+
+Flutter
+
+•
+
+Django
+
+•
+
+Flask
+
+Bases de Datos:
+• SQL (MySQL, PostgreSQL)
+•
+
+NoSQL (MongoDB)
+
+Herramientas:
+• Git y GitHub
+•
+
+Docker
+
+Idiomas:
+Español: Nativo - Inglés: Básico (lectura técnica)
+
+ESTUDIOS REALIZADOS
+SECUNDARIA:
+TITULO OBTENIDO:
+FECHA:
+
+INST EDUCATIVA SAN JOSE DE ORITO
+BACHILLER ACADÉMICO
+01/12/2023
+
+CENTRO:
+TITULO OBTENIDO:
+SOFTWARE
+FECHA:
+
+SENA
+TECNICO EN PROGRAMACION DE
+
+CENTRO:
+TITULO OBTENIDO:
+principiantes desde 0
+FECHA:
+
+PLATAFORMA UDEMY
+CERTIFICADO TypeScript para
+
+CENTRO:
+TITULO OBTENIDO:
+Certification
+FECHA:
+
+PLATAFORMA certiprof
+Scrum Foundation Professional
+
+01/12/2023
+
+28/03/2025
+
+28/03/2025
+
+EXPERIENCIA LABORAL
+
+EMPRESA:
+SENA
+CARGO:
+MONITOR FÁBRICA DE SOFTWARE
+PERIODO LABORADO:
+22/04/2024 – 06/12/2024
+JEFE INMEDIATO:
+HENRY EDUARDO BASTIDAS
+DIRECCION:
+B/ Popayan, CENTRO DE
+TELEINFORMÁTICA Y PRODUCCIÓN INDUSTRIAL
+TELEFONO:
+3158808138
+FUNCIONES REALIZADAS
+Desarrollador FullStack
+•
+
+•
+
+•
+•
+
+Desarrollé y estructuré documentación técnica para el levantamiento de
+requerimientos de un aplicativo institucional del SENA.
+Colaboré en equipo bajo la metodología ágil SCRUM, facilitando la
+comunicación entre áreas técnicas y la comunidad indígena Ámbaló para
+garantizar entregas eficientes.
+Trabajé bajo la metodología Git Flow para el control de versiones y el
+trabajo colaborativo en entornos de desarrollo en la nube.
+Me desempeñé como monitor del ambiente de formación, brindando soporte
+técnico y gestionando el cierre de tickets en plataformas institucionales del
+SENA.
+
+PROYECTOS PERSONALES Y FORMATIVOS
+AMPIU YELL
+
+Proyecto formativo enfocado en el desarrollo de una aplicación web informativa
+para el aplicativo Ampiu Yell, donde participé activamente en la implementación
+tanto del frontend como del backend, aplicando buenas prácticas de desarrollo de
+software.
+En el frontend, diseñé e implementé una landing page responsiva e intuitiva
+utilizando React y TypeScript, estructurando los componentes de manera modular
+y orientada a la experiencia de usuario. La aplicación presenta de forma clara la
+información del proyecto e integra funcionalidades para la descarga de la
+aplicación móvil, facilitando la interacción con los usuarios finales.
+En el backend, implementé vistas y lógica de negocio en Python utilizando el
+framework Django, permitiendo el correcto funcionamiento de la aplicación y el
+consumo de APIs, garantizando una comunicación eficiente entre frontend y
+backend.
+El proyecto fue desplegado en un entorno productivo, asegurando accesibilidad
+desde distintos dispositivos y navegadores.
+Tecnologías utilizadas:
+• React
+• TypeScript
+• Python
+• Django
+• Git y GitHub
+• Netlify
+Enlace del proyecto: https://glistening-druid-395662.netlify.app/
+
+PROYECTO PERSONAL – App Móvil Pokémons (Ionic React)
+Desarrollé una aplicación móvil híbrida utilizando el framework Ionic con React y
+TypeScript, enfocada en la exploración e interacción con datos de la PokéAPI, una API
+pública que provee información de Pokémon en tiempo real (nombres, sprites, tipos,
+estadísticas, etc.) .
+La aplicación fue diseñada para funcionar en dispositivos Android, iOS y también en la
+web, aprovechando Capacitor para la integración nativa y experiencia multiplataforma. El
+proyecto incluye una interfaz responsiva, pestañas de navegación y funcionalidades clave
+para mostrar y gestionar datos de Pokémon directamente desde la API oficial.
+Responsabilidades y logros técnicos:
+
+• Implementé la estructura de la app con Ionic Framework y React, utilizando
+componentes adaptados a dispositivos móviles y web.
+
+• Integré de forma dinámica la PokéAPI (https://pokeapi.co/) para obtener y mostrar
+información de múltiples generaciones de Pokémon.
+
+• Construí servicios y lógica de consumo API para realizar peticiones HTTP
+asíncronas desde la app y renderizar datos actualizados en las vistas.
+
+•
+
+Desarrollé pantallas de lista, detalle y navegación principal con rutas y gestión de
+estado, aplicando los principios de una aplicación móvil moderna.
+
+• Configuré y utilicé Capacitor para empaquetar la app como aplicación nativa en
+
+Android y iOS, manteniendo compatibilidad multiplataforma sin reescribir código
+por separado.
+
+• Utilicé herramientas como Vite para velocidad de desarrollo, y Cypress / ESLint
+para pruebas y calidad de código.
+
+Tecnologías utilizadas:
+•
+
+Ionic Framework
+
+•
+
+React
+
+•
+
+TypeScript
+
+•
+
+Capacitor
+
+•
+
+Vite
+
+•
+
+Git y GitHub
+
+•
+
+Cypress (E2E testing)
+
+•
+
+Consumo de APIs REST
+
+Repositorio del proyecto:
+https://github.com/maubry-ortega/app_mobile_tap_ionic_pokemon
+
+PROYECTO PERSONAL – Aplicativo de Películas (Python – Flask)
+Proyecto personal enfocado en el desarrollo de un aplicativo web para la gestión y
+visualización de películas, implementado utilizando Python con el framework Flask,
+integrando tanto backend como renderizado de vistas mediante templates.
+El aplicativo consume y gestiona información almacenada en una base de datos NoSQL
+(MongoDB), utilizando un ODM para estructurar y manipular los datos de manera eficiente.
+La aplicación permite realizar operaciones CRUD, demostrando el manejo completo del flujo
+de datos entre servidor, base de datos y presentación.
+Responsabilidades y logros técnicos:
+•
+
+Desarrollo del backend en Python utilizando Flask, estructurando rutas,
+controladores y lógica de negocio.
+
+•
+
+Implementación de templates HTML para el renderizado dinámico de vistas desde
+el servidor.
+
+•
+
+Integración con MongoDB mediante un ODM, facilitando la persistencia y consulta
+de datos.
+
+•
+
+Implementación de operaciones CRUD para la gestión de películas.
+
+•
+
+Despliegue del aplicativo en un entorno productivo utilizando Render, permitiendo
+acceso público a la aplicación.
+
+•
+
+Uso de control de versiones con Git y GitHub durante todo el desarrollo.
+
+Tecnologías utilizadas:
+•
+
+Python
+
+•
+
+Flask
+
+•
+
+HTML / Templates Jinja
+
+•
+
+MongoDB
+
+•
+
+ODM (Object Document Mapper)
+
+•
+
+Git y GitHub
+
+•
+
+Render (deploy)
+
+Aplicación en producción:
+https://flask-peliculas-odm-mongo.onrender.com/
+
+Aquí encontrarás mis proyectos personales y formativos enfocados en desarrollo de
+software, donde aplico tecnologías como React, TypeScript, Python, Node.js y
+frameworks modernos para la construcción de aplicaciones web y móviles.:
+https://github.com/maubry-ortega
+
+REFERENCIAS FAMILIARES
+JENNIFER SÁNCHEZ
+AUXILIAR DE PRIMERA INFANCIA
+3206456151
+ORITO, PUTUMAYO
+VEREDA EL YARUMO
+MADRE
+
+NOMBRE:
+DESEMPEÑO:
+CELULAR:
+DIRECCION:
+PARENTESCO:
+
+NOMBRE:
+DESEMPEÑO:
+CELULAR:
+DIRECCION:
+
+ROCIO ORTEGA
+AUXILIAR de enfermeria
+3207868771
+ORITO, PUTUMAYO
+VEREDA EL YARUMO
+TIA
+
+PARENTESCO:
+
+REFERENCIAS PERSONALES
+
+NOMBRE:
+DESEMPEÑO:
+CELULAR:
+DIRECCION:
+PARENTESCO:
+
+NOMBRE:
+DESEMPEÑO:
+CELULAR:
+DIRECCION:
+PARENTESCO:
+
+ESTELA ARTEAGA
+AMA DE CASA
+3214944519
+ORITO, PUTUMAYO
+VEREDA 35
+AMIGA
+
+JUAN MIRANDA
+DESARROLLADOR DE SOFTWARE
+3058821847
+POPAYAN
+B/ Pandiguando
+AMIGO
+
+MAUBRY YADID ORTEGA
+SANCHEZ
+
+25 de septiembre de 2024
+100429562
+25 de septiembre de 2027
+
+Policía Nacional de Colombia
+
+https://antecedentes.policia.gov.co:7005/WebJudicial/form...
+
+Consulta en línea de Antecedentes Penales y Requerimientos Judiciales
+La Policía Nacional de Colombia informa:
+Que siendo las 02:28:08 PM horas del 07/02/2026, el ciudadano identificado con:
+Cédula de Ciudadanía Nº 1115548450
+Apellidos y Nombres: ORTEGA SANCHEZ MAUBRY YADID
+NO TIENE ASUNTOS PENDIENTES CON LAS AUTORIDADES JUDICIALES
+de conformidad con lo establecido en el artículo 248 de la Constitución Política de
+Colombia.
+En cumplimiento de la Sentencia SU-458 del 21 de junio de 2012, proferida por la
+Honorable Corte Constitucional, la leyenda “NO TIENE ASUNTOS PENDIENTES CON
+LAS AUTORIDADES JUDICIALES” aplica para todas aquellas personas que no registran
+antecedentes y para quienes la autoridad judicial competente haya decretado la extinción
+de la condena o la prescripción de la pena.
+Esta consulta es válida siempre y cuando el número de identificación y nombres,
+correspondan con el documento de identidad registrado y solo aplica para el territorio
+colombiano de acuerdo a lo establecido en el ordenamiento constitucional.
+Si tiene alguna duda con el resultado, consulte las preguntas frecuentes o acérquese a
+las instalaciones de la Policía Nacional más cercanas.
+
+Dirección: Avenida El Dorado #
+75 – 25 barrio Modelia, Bogotá
+D.C.
+Atención administrativa: Lunes
+a Viernes 8:00 am a 12:00 pm y
+2:00 pm a 5:00 pm
+Línea de atención al ciudadano:
+5159700 ext. 30552 (Bogotá)
+Resto del país: 018000 910
+112
+E-mail: dijin.araicatc@policia.gov.co
+
+Presidencia
+de la República
+
+1 of 2
+
+Ministerio de
+Defensa Nacional
+
+Portal Único
+
+GOV.CO
+
+de Contratación
+
+2/7/26, 19:31
+
+CERTIFICADO DE ANTECEDENTES
+CERTIFICADO ORDINARIO
+No. 290899256
+
+PIB
+14:32:41
+Hoja 1 de 01
+
+Bogotá DC, 07 de febrero del 2026
+La PROCURADURIA GENERAL DE LA NACIÓN certifica que una vez consultado el Sistema de Información de Registro de Sanciones e Inhabilidades
+(SIRI), el(la) señor(a) MAUBRY YADID ORTEGA SANCHEZ identificado(a) con Cédula de ciudadanía número 1115548450:
+NO REGISTRA SANCIONES NI INHABILIDADES VIGENTES
+
+ADVERTENCIA: La certificación de antecedentes contiene las anotaciones de las sanciones o inhabilidades que se encuentren vigentes. Cuando se
+trate de nombramiento o posesión en cargos que exijan para su desempeño ausencia de antecedentes, se certificarán todas las anotaciones que
+figuren en el registro. Anterior, de acuerdo a los incisos 3o. y 4o. del artículo 238 Ley 1952 de 2019.
+
+NOTA: El certificado de antecedentes disciplinarios es un documento que contiene las anotaciones e inhabilidades generadas por sanciones penales,
+disciplinarias, inhabilidades que se deriven de las relaciones contractuales con el estado, de los fallos con responsabilidad fiscal, de las decisiones de
+pérdida de investidura y de las condenas proferidas contra servidores, ex servidores públicos y particulares que desempeñen funciones públicas en
+ejercicio de la acción de repetición o llamamiento en garantía. Este documento tiene efectos para acceder al sector público, en los términos que
+establezca la Constitución Politica y la ley particular o demás disposiciones vigentes. El Sistema SIRI reporta como antecedentes solamente las
+sanciones con debida ejecutoria recibidas de las autoridades nacionales colombianas. En caso de nombramiento o suscripción de contratos con el
+Estado, es responsabilidad de la Entidad, validar la información de antecedentes del aspirante en la página web:
+https://www.procuraduria.gov.co/Pages/certificado-antecedentes.aspx
+
+Mario Enrique Castro González
+Jefe División de Relacionamiento Con El Ciudadano (C)
+
+ATENCIÓN :
+ESTE CERTIFICADO CONSTA DE 01 HOJA(S), SOLO ES VALIDO EN SU TOTALIDAD. VERIFIQUE QUE EL NUMERO DEL CERTIFICADO SEA EL MISMO EN
+TODAS LAS HOJAS.
+
+División de Relacionamiento con el Ciudadano.
+Línea gratuita 018000910315
+Carrera 5 No. 15 - 60 Piso 1; Pbx 5878750 ext. 13170; Bogotá D.C.
+www.procuraduria.gov.co
+
+
